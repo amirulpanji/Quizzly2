@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "456764405952",
+    "project_id": "quizpas2",
+    "storage_bucket": "quizpas2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:456764405952:android:1d4a631564a686e2b91525",
+        "android_client_info": {
+          "package_name": "com.example.quizpas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgDdJy50CIcMwfyysu7ZTrf5ezql0UYzg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
